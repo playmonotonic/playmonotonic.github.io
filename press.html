@@ -78,14 +78,14 @@ footer .c{margin-inline-start:auto}
 <main>
 <header class="hero p"><div class="wrap"><div class="txt">
 <h1>Press kit</h1>
-<p>Mono Tonic is a small studio from Ukraine making tiny 1-bit games for Playdate. Twelve games are out: eight of mini golf on one home-made engine, two daily puzzle games, a traffic arcade and a fishing game set in Chornobyl. There is also a music tracker and a book reader.</p>
+<p>Mono Tonic is a small studio from Ukraine making tiny 1-bit games for Playdate. Nine games are out: seven of mini golf on one home-made engine, a daily puzzle game and a fishing game set in Chornobyl. There is also a music tracker and a book reader.</p>
 <p>You can use everything here in articles, videos and streams.</p>
 <div class="btns"><a class="btn" href="mono-tonic-press-kit.zip" download>Download all</a><button class="px" id="motion" type="button">Pause clips</button></div>
 <p class="fact">The zip has the logo in two colours, a banner and up to three GIFs per title. For questions, leave a comment on any <a href="https://van9-wuz.itch.io">itch.io page</a>.</p>
 </div></div></header>
 <section><div class="wrap press" id="list"></div></section>
 </main>
-<footer><div class="wrap"><a href="https://van9-wuz.itch.io">itch.io</a><a href="https://www.youtube.com/@playmonotonic">YouTube</a><a href="./">Home</a><a href="crankstep/">Crankstep manual</a><span class="c">© Mono Tonic</span></div></footer>
+<footer><div class="wrap"><a href="https://van9-wuz.itch.io">itch.io</a><a href="./">Home</a><a href="crankstep/">Crankstep manual</a><span class="c">© Mono Tonic</span></div></footer>
 <script src="games.js"></script>
 <script>
 document.getElementById('list').innerHTML=games.map(([n,,p,s,,t,l="English and Ukrainian"])=>`<article>${clip(n,s)}<h2 style="font-size:26px">${n}</h2><p>${t}</p><p class="fact">Playdate · ${l} · ${p} · <a href="${url(s)}">van9-wuz.itch.io/${s}</a></p></article>`).join('');
