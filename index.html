@@ -53,6 +53,12 @@ h3{margin:0;font-size:21px;line-height:1.2}
 .free{color:var(--l)}
 .price s{display:none}
 .item p{margin:0;color:var(--m);font-size:16px}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
+.vids a{text-decoration:none}
+.vids img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:3px solid var(--p);margin-bottom:12px}
+.vids a:hover img,.vids a:focus-visible img{border-color:var(--l)}
+.vids a:hover h3,.vids a:focus-visible h3{color:var(--l)}
+.vids h3{font-size:18px}
 .next{background:var(--l);color:var(--d)}
 .next .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;align-items:stretch}
 .next .card{background:var(--d);color:var(--p);padding:28px;display:flex;gap:20px;align-items:center}
@@ -70,11 +76,11 @@ footer .c{margin-inline-start:auto}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b><svg width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges" aria-hidden="true"><path fill="#e4e1d8" d="M8 4h2v1h-2zM8 5h2v1h-2zM17 5h5v1h-5zM8 6h2v1h-2zM16 6h1v1h-1zM19 6h1v1h-1zM22 6h1v1h-1zM9 7h2v1h-2zM15 7h1v1h-1zM19 7h1v1h-1zM23 7h1v1h-1zM9 8h2v1h-2zM14 8h1v1h-1zM16 8h1v1h-1zM19 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM9 9h2v1h-2zM13 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM25 9h1v1h-1zM9 10h2v1h-2zM13 10h1v1h-1zM18 10h3v1h-3zM25 10h1v1h-1zM7 11h1v1h-1zM9 11h2v1h-2zM13 11h13v1h-13zM7 12h1v1h-1zM9 12h3v1h-3zM21 12h1v1h-1zM7 13h1v1h-1zM10 13h2v1h-2zM21 13h1v1h-1zM7 14h1v1h-1zM10 14h2v1h-2zM13 14h9v1h-9zM7 15h1v1h-1zM10 15h2v1h-2zM21 15h1v1h-1zM7 16h1v1h-1zM10 16h2v1h-2zM18 16h1v1h-1zM21 16h1v1h-1zM7 17h1v1h-1zM10 17h3v1h-3zM21 17h1v1h-1zM7 18h1v1h-1zM11 18h2v1h-2zM17 18h1v1h-1zM21 18h1v1h-1zM7 19h1v1h-1zM11 19h2v1h-2zM21 19h1v1h-1zM7 20h1v1h-1zM11 20h2v1h-2zM17 20h1v1h-1zM21 20h1v1h-1zM7 21h1v1h-1zM11 21h2v1h-2zM15 21h2v1h-2zM18 21h2v1h-2zM21 21h1v1h-1zM7 22h1v1h-1zM11 22h2v1h-2zM17 22h1v1h-1zM21 22h1v1h-1zM7 23h1v1h-1zM12 23h2v1h-2zM21 23h1v1h-1zM7 24h1v1h-1zM12 24h2v1h-2zM16 24h1v1h-1zM21 24h1v1h-1zM7 25h1v1h-1zM12 25h2v1h-2zM19 25h1v1h-1zM21 25h1v1h-1zM7 26h1v1h-1zM21 26h1v1h-1zM7 27h15v1h-15zM7 28h15v1h-15z"/></svg>Mono Tonic</b><a href="#menu">Menu</a><a href="#next">Next round</a><a href="#about">About</a></div></nav>
+<nav><div class="wrap"><b><svg width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges" aria-hidden="true"><path fill="#e4e1d8" d="M8 4h2v1h-2zM8 5h2v1h-2zM17 5h5v1h-5zM8 6h2v1h-2zM16 6h1v1h-1zM19 6h1v1h-1zM22 6h1v1h-1zM9 7h2v1h-2zM15 7h1v1h-1zM19 7h1v1h-1zM23 7h1v1h-1zM9 8h2v1h-2zM14 8h1v1h-1zM16 8h1v1h-1zM19 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM9 9h2v1h-2zM13 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM25 9h1v1h-1zM9 10h2v1h-2zM13 10h1v1h-1zM18 10h3v1h-3zM25 10h1v1h-1zM7 11h1v1h-1zM9 11h2v1h-2zM13 11h13v1h-13zM7 12h1v1h-1zM9 12h3v1h-3zM21 12h1v1h-1zM7 13h1v1h-1zM10 13h2v1h-2zM21 13h1v1h-1zM7 14h1v1h-1zM10 14h2v1h-2zM13 14h9v1h-9zM7 15h1v1h-1zM10 15h2v1h-2zM21 15h1v1h-1zM7 16h1v1h-1zM10 16h2v1h-2zM18 16h1v1h-1zM21 16h1v1h-1zM7 17h1v1h-1zM10 17h3v1h-3zM21 17h1v1h-1zM7 18h1v1h-1zM11 18h2v1h-2zM17 18h1v1h-1zM21 18h1v1h-1zM7 19h1v1h-1zM11 19h2v1h-2zM21 19h1v1h-1zM7 20h1v1h-1zM11 20h2v1h-2zM17 20h1v1h-1zM21 20h1v1h-1zM7 21h1v1h-1zM11 21h2v1h-2zM15 21h2v1h-2zM18 21h2v1h-2zM21 21h1v1h-1zM7 22h1v1h-1zM11 22h2v1h-2zM17 22h1v1h-1zM21 22h1v1h-1zM7 23h1v1h-1zM12 23h2v1h-2zM21 23h1v1h-1zM7 24h1v1h-1zM12 24h2v1h-2zM16 24h1v1h-1zM21 24h1v1h-1zM7 25h1v1h-1zM12 25h2v1h-2zM19 25h1v1h-1zM21 25h1v1h-1zM7 26h1v1h-1zM21 26h1v1h-1zM7 27h15v1h-15zM7 28h15v1h-15z"/></svg>Mono Tonic</b><a href="#menu">Menu</a><a href="#watch">Watch</a><a href="#next">Next round</a><a href="#about">About</a></div></nav>
 <header class="hero"><div class="wrap">
 <div class="txt">
 <h1>Mono Tonic</h1>
-<p>Tiny 1-bit games for Playdate. Twelve on the menu: mini golf, space golf, daily puzzles and a quiet fishing trip. Plus a music tracker and a book reader. Made in Ukraine.</p>
+<p>Tiny 1-bit games for Playdate. Twelve on the menu: mini golf, space golf, daily puzzles, night traffic and a quiet fishing trip. Plus a music tracker and a book reader. Made in Ukraine.</p>
 <div class="btns"><a class="btn" href="https://van9-wuz.itch.io">Play on itch.io</a><a class="btn ghost" href="#menu">See the menu</a></div>
 </div>
 <div class="art"><div><svg viewBox="0 0 32 32" shape-rendering="crispEdges" role="img" aria-label="Pixel tonic glass with a straw and a lime slice"><path fill="#16150f" d="M8 4h2v1h-2zM8 5h2v1h-2zM17 5h5v1h-5zM8 6h2v1h-2zM16 6h1v1h-1zM19 6h1v1h-1zM22 6h1v1h-1zM9 7h2v1h-2zM15 7h1v1h-1zM19 7h1v1h-1zM23 7h1v1h-1zM9 8h2v1h-2zM14 8h1v1h-1zM16 8h1v1h-1zM19 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM9 9h2v1h-2zM13 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM25 9h1v1h-1zM9 10h2v1h-2zM13 10h1v1h-1zM18 10h3v1h-3zM25 10h1v1h-1zM7 11h1v1h-1zM9 11h2v1h-2zM13 11h13v1h-13zM7 12h1v1h-1zM9 12h3v1h-3zM21 12h1v1h-1zM7 13h1v1h-1zM10 13h2v1h-2zM21 13h1v1h-1zM7 14h1v1h-1zM10 14h2v1h-2zM13 14h9v1h-9zM7 15h1v1h-1zM10 15h2v1h-2zM21 15h1v1h-1zM7 16h1v1h-1zM10 16h2v1h-2zM18 16h1v1h-1zM21 16h1v1h-1zM7 17h1v1h-1zM10 17h3v1h-3zM21 17h1v1h-1zM7 18h1v1h-1zM11 18h2v1h-2zM17 18h1v1h-1zM21 18h1v1h-1zM7 19h1v1h-1zM11 19h2v1h-2zM21 19h1v1h-1zM7 20h1v1h-1zM11 20h2v1h-2zM17 20h1v1h-1zM21 20h1v1h-1zM7 21h1v1h-1zM11 21h2v1h-2zM15 21h2v1h-2zM18 21h2v1h-2zM21 21h1v1h-1zM7 22h1v1h-1zM11 22h2v1h-2zM17 22h1v1h-1zM21 22h1v1h-1zM7 23h1v1h-1zM12 23h2v1h-2zM21 23h1v1h-1zM7 24h1v1h-1zM12 24h2v1h-2zM16 24h1v1h-1zM21 24h1v1h-1zM7 25h1v1h-1zM12 25h2v1h-2zM19 25h1v1h-1zM21 25h1v1h-1zM7 26h1v1h-1zM21 26h1v1h-1zM7 27h15v1h-15zM7 28h15v1h-15z"/></svg></div></div>
@@ -84,13 +90,16 @@ footer .c{margin-inline-start:auto}
 <div class="head"><h2>The menu</h2><p>Every drink is made for the crank. Tap one to open it on itch.io.</p><button class="px" id="motion" type="button">Pause clips</button></div>
 <div class="menu" id="list"></div>
 </div></section>
+<section id="watch"><div class="wrap">
+<div class="head"><h2>Watch</h2><p>Videos on <a href="https://www.youtube.com/@playmonotonic">our YouTube channel</a>.</p></div>
+<div class="vids" id="vids"></div>
+</div></section>
 <section class="next" id="next"><div class="wrap">
 <div><h2>Next round</h2><p>A new game is being mixed right now.</p></div>
-<div class="card" id="n1"></div>
 </div></section>
 <section class="about" id="about"><div class="wrap">
 <div><h2>About the bar</h2>
-<p>I'm a developer from Ukraine making small, crank-first games for Playdate. All my golf games run on one engine I built, so each new course is mostly about fresh ideas: Route 66, a soda fountain, diner tables, outer space and a race track. Every game speaks English and Ukrainian.</p>
+<p>I'm a developer from Ukraine making small, crank-first games for Playdate. All my golf games run on one engine I built, so each new course is mostly about fresh ideas: Route 66, a soda fountain, diner tables, outer space, a race track and the inside of a pyramid. Every game speaks English and Ukrainian.</p>
 <p>Writing about the games? The <a href="press.html">press kit</a> has clips, logos and a paragraph on each one.</p>
 <p>Making music with Crankstep? The <a href="crankstep/">manual</a> explains every screen, with videos, in English and Ukrainian.</p></div>
 <div class="facts"><div><strong>12</strong>games out</div><div><strong>8</strong>golf games, one engine</div><div><strong>7</strong>free to play</div></div>
@@ -100,8 +109,7 @@ footer .c{margin-inline-start:auto}
 <script src="games.js"></script>
 <script>
 document.getElementById('list').innerHTML=games.map(([n,d,p,s])=>`<a class="item" href="${url(s)}">${clip(n,s)}<div class="b"><div class="t"><h3>${n}</h3><span class="dots"></span><span class="price${p==='Free'?' free':''}">${p}</span></div><p>${d}</p></div></a>`).join('');
-const soon=[["n1","Spellwinder","A roguelike for Playdate.","record"]];
-for(const [id,n,d,k] of soon)document.getElementById(id).innerHTML=`${ico(k,56,'#c6f432')}<div><h3>${n}</h3><p>${d}</p></div>`;
+document.getElementById('vids').innerHTML=videos.map(([,id,t,img])=>`<a href="https://youtu.be/${id}"><img src="${img}" alt="" width="1280" height="720" loading="lazy"><h3>${t}</h3></a>`).join('');
 clips(document.getElementById('motion'));
 </script>
 </body>
