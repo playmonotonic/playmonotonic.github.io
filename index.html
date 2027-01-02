@@ -96,6 +96,7 @@ footer .c{margin-inline-start:auto}
 </div></section>
 <section class="next" id="next"><div class="wrap">
 <div><h2>Next round</h2><p>A new game is being mixed right now.</p></div>
+<div class="card" id="n1"></div>
 </div></section>
 <section class="about" id="about"><div class="wrap">
 <div><h2>About the bar</h2>
@@ -110,6 +111,8 @@ footer .c{margin-inline-start:auto}
 <script>
 document.getElementById('list').innerHTML=games.map(([n,d,p,s])=>`<a class="item" href="${url(s)}">${clip(n,s)}<div class="b"><div class="t"><h3>${n}</h3><span class="dots"></span><span class="price${p==='Free'?' free':''}">${p}</span></div><p>${d}</p></div></a>`).join('');
 document.getElementById('vids').innerHTML=videos.map(([,id,t,img])=>`<a href="https://youtu.be/${id}"><img src="${img}" alt="" width="1280" height="720" loading="lazy"><h3>${t}</h3></a>`).join('');
+const soon=[["n1","Spellwinder","A roguelike for Playdate.","record"]];
+for(const [id,n,d,k] of soon)document.getElementById(id).innerHTML=`${ico(k,56,'#c6f432')}<div><h3>${n}</h3><p>${d}</p></div>`;
 clips(document.getElementById('motion'));
 </script>
 </body>
